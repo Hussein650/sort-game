@@ -1,0 +1,36 @@
+/* Main rules */
+body {
+  direction: rtl;
+  font-family: 'El Messiri';
+  background-color: rgb(53, 24, 13);
+}
+/* ========== */
+.game-box {
+  width: 280px;
+  height: 280px;
+  background-color: rgb(65, 31, 17);
+  position: relative;
+}
+.game-box .number {
+  width: 23%;
+  height: 23%;
+  background-color: rgb(87, 41, 22);
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: all 10ms linear;
+}
+.result {
+  display: none;
+  background-color: rgb(87, 41, 22);
+  width: 200px;
+  position: absolute;
+  top: 25%;
+  left:  50%;
+  transform: translate(-50%, -50%);
+}
+.developer-name {
+  color: rgb(129, 102, 85);
+  cursor: pointer;
+}
